@@ -1,0 +1,90 @@
+/* Container */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fefefe;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+/* Heading */
+.container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.urdu-swal {
+  font-family: "Segoe UI", Roboto, "Noto Nastaliq Urdu", system-ui, sans-serif;
+}
+
+.swal2-title, .swal2-content {
+  direction: rtl;
+}
+
+/* Todo List */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-item span {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Actions Buttons */
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.actions .edit {
+  background-color: #2196f3;
+  color: #fff;
+}
+
+.actions .save {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.actions .delete {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.actions button:hover {
+  opacity: 0.9;
+}

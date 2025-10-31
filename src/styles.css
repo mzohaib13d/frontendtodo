@@ -1,0 +1,127 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #00ffc2;
+  --muted: #9aa3ad;
+}
+
+body {
+  background: linear-gradient(180deg, #081127 0%, #081a2b 100%);
+  color: var(--accent);
+  font-family: "Segoe UI", Roboto, "Noto Nastaliq Urdu", system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+/* asad */
+.container {
+  max-width: 720px;
+  margin: 40px auto;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 14px;
+  color: var(--accent);
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.todo-form input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: #07101a;
+  color: var(--accent);
+  outline: none;
+}
+
+.todo-item .left {
+  flex: 1; /* This makes the left section take available space */
+  min-width: 0; /* Important for text overflow */
+}
+
+.todo-item .left input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 2px solid #00ffcc;
+  border-radius: 6px;
+  background: #07101a;
+  color: var(--accent);
+  outline: none;
+  font-size: 16px;
+}
+
+.todo-form button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(90deg, #00b894, #00ffc2);
+  color: #042024;
+  font-weight: 600;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  margin-bottom: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.todo-item .left span {
+  cursor: pointer;
+  user-select: none;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  color: var(--accent);
+  font-size: 16px;
+}
+
+.actions button:hover {
+  transform: scale(1.06);
+  opacity: 0.9;
+}
+
